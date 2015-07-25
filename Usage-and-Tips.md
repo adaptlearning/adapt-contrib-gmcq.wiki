@@ -20,6 +20,8 @@ Here are some techniques for getting the most from **GMCQ**:
 
 + **GMCQs** can add colour and variety to otherwise dry assessments. Think creatively&mdash;is there an image that can represent the answer? If so, a **GMCQ** could be a good option, although be mindful of any accessibility requirements.
 
+[To Do: add tip about how to align images: left, center, or right.]
+
 ###General tips on using questions:  
 
 + Consider using questions early in the page to help increase engagement and get the learner reflecting on the topic at hand. This approach helps to engage any existing knowledge as well as provide the learner to self-assess on their current level of understanding. Questions pitched at the right level and accompanied by well-crafted feedback can help create conditions for learning by making clear any existing gaps in knowledge and reinforce the relevance of the training available on the rest of the page.  
