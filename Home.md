@@ -4,9 +4,15 @@
 
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/gmcq01.gif" alt="GMCQ in action" alt="GMCQ in action">
 
-The **Graphical Multiple Choice Question (GMCQ)** is a component that lets learners select the correct answer or answers by selecting one or more images. There is no limit to the number of options but presentation of images must be configured to display as a row containing either 2, 3, or 4 images for spanned or 1 or 2 for single width. If there are more images that that specified in the config they will wrap onto a new row and should this second row contain less images than the first you can chose whether the images are centre, left or right aligned.  
+The **Graphical Multiple Choice Question (GMCQ)** is a component that lets learners select the correct answer by selecting one or more images. There is no limit to the number of image/options. Options are arranged horizontally. The number of options displayed in a single row is determined by the width of the options' images. Options that cannot fit in a single row will wrap to a second row.
 
-Each option not only contains an image but also option title and an option indicator, these cannot be disabled. There is also the option to offer multiple attempts, provide feedback and display an indication of whether the answers given we correct, incorrect or partially correct.   
+Each option contains an image, a title, and an option indicator. The indicator will radio buttons if only one option is specified as the correct answer. It will be checkboxes if more than one option is required for a correct answer.   
+
+Upon submission, feedback is provided via the [tutor extension](https://github.com/adaptlearning/adapt-contrib-tutor), if installed. Feedback can be provided for correct, incorrect and partially correct answers.
+
+If all answers are correct, no further learner interaction is available.
+
+If one or more answers are incorrect, the user may reset their submission, and try again. The number of times they can do this is determined by the **Attempts** setting. Subsequent submissions are treated as before, until the maximum number of attempts is reached. At this point, the user is presented with the opportunity to view the model answer, and compare this with their own submission. Further submission is not allowed.  
 <div float align=right><a href="#top">Back to Top</a></div>
 
 [Visit the page dedicated to Usage and Tips.](https://github.com/adaptlearning/adapt-contrib-gmcq/wiki/Usage-and-Tips)
