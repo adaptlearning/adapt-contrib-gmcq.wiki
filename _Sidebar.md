@@ -1,4 +1,4 @@
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/adapt-logo_208x200.gif" alt="adapt logo">  
+<a href="https://github.com/adaptlearning/adapt_framework/wiki"><img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/adapt-logo_208x200.gif" alt="adapt logo"></a> 
 
 ###Getting Started
 * [Framework in Five Minutes](https://github.com/adaptlearning/adapt_framework/wiki/Framework-in-five-minutes)
@@ -13,17 +13,17 @@
 * [Creating Your First Course](https://github.com/adaptlearning/adapt_framework/wiki/Creating-your-first-course)
 * [Styling Your Course](https://github.com/adaptlearning/adapt_framework/wiki/Styling-your-course)
 * [Core Plugins in the Adapt Learning Framework](https://github.com/adaptlearning/adapt_framework/wiki/Core-Plug-ins-in-the-Adapt-Learning-Framework)
-  * [Accordion](https://github.com/adaptlearning/adapt-contrib-accordion/wiki)     
+  * [Accordion](https://github.com/adaptlearning/adapt-contrib-accordion/wiki)  
   * [Assessment](https://github.com/adaptlearning/adapt-contrib-assessment/wiki)    
   * [Assessment Results](https://github.com/adaptlearning/adapt-contrib-assessmentResults/wiki)  
-  * [Blank](https://github.com/adaptlearning/adapt-contrib-blank/wiki) 
+  * [Blank](https://github.com/adaptlearning/adapt-contrib-blank/wiki)   
   * [Bookmarking](https://github.com/adaptlearning/adapt-contrib-bookmarking/wiki)  
   * [Box Menu](https://github.com/adaptlearning/adapt-contrib-boxmenu/wiki)     
-  * [Graphic](https://github.com/adaptlearning/adapt-contrib-graphic/wiki)    
-  * Graphical Multiple Choice Question  
+  * [Graphic](https://github.com/adaptlearning/adapt-contrib-graphic/wiki) 
+  * Graphical Multiple Choice Question    
     * [Wiki Home](https://github.com/adaptlearning/adapt-contrib-gmcq/wiki)  
-    * [Usage and Tips](https://github.com/adaptlearning/adapt-contrib-gmcq/wiki/Usage-and-Tips)   
-    * [Source Code](https://github.com/adaptlearning/adapt-contrib-gmcq)
+    * [Usage and Tips](https://github.com/adaptlearning/adapt-contrib-gmcq/wiki/Usage-and-Tips) 
+    * [Source Code](https://github.com/adaptlearning/adapt-contrib-gmcq)    
   * [Hot Graphic](https://github.com/adaptlearning/adapt-contrib-hotgraphic/wiki)  
   * [Matching](https://github.com/adaptlearning/adapt-contrib-matching/wiki)  
   * [Media](https://github.com/adaptlearning/adapt-contrib-media/wiki)      
