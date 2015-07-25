@@ -19,10 +19,11 @@
   * [Blank](https://github.com/adaptlearning/adapt-contrib-blank) 
   * [Bookmarking](https://github.com/adaptlearning/adapt-contrib-bookmarking)  
   * [Box Menu](https://github.com/adaptlearning/adapt-contrib-boxmenu)     
-  * [Graphic](https://github.com/adaptlearning/adapt-contrib-graphic)    
-  * [Graphical Multiple Choice Question](https://github.com/adaptlearning/adapt-contrib-gmcq)  
+  * [Graphic](https://github.com/adaptlearning/adapt-contrib-graphic/wiki)    
+  * Graphical Multiple Choice Question  
     * [Wiki Home](https://github.com/adaptlearning/adapt-contrib-gmcq/wiki)  
     * [Usage and Tips](https://github.com/adaptlearning/adapt-contrib-gmcq/wiki/Usage-and-Tips)   
+    * [Source Code](https://github.com/adaptlearning/adapt-contrib-gmcq)
   * [Hot Graphic](https://github.com/adaptlearning/adapt-contrib-hotgraphic)  
   * [Matching](https://github.com/adaptlearning/adapt-contrib-matching)  
   * [Media](https://github.com/adaptlearning/adapt-contrib-media)      
