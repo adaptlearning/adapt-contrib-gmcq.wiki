@@ -1,4 +1,4 @@
-#adapt-contrib-gmcq
+#Graphical Multiple Choice Question (GMCQ)
 
 **Graphical Multiple Choice Question** is a *question component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 
